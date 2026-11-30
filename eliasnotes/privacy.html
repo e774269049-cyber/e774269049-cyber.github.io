@@ -7,8 +7,8 @@
 <h2>Information we access</h2>
 <ul>
 <li><b>Account information:</b> When you sign in with Google, we receive your name, email address and a unique account ID, used only to authenticate you and sync your notes.</li>
-<li><b>Your notes:</b> The notes you create are stored on your device and, when sync is enabled, in Firebase (Authentication and Cloud Firestore) linked to your account.</li>
-<li><b>Google Drive (app data folder):</b> If you use backup, the app requests the <code>drive.appdata</code> scope. It can only access its own hidden app-data folder, never your other Drive files.</li>
+<li><b>Your notes:</b> The notes you create are stored on your device. If you enable backup, a copy is saved in your own Google Drive app-data folder.</li>
+<li><b>Google Drive (app data folder):</b> If you use backup or sync, the app requests the <code>drive.appdata</code> scope. It can only access its own hidden app-data folder, never your other Drive files.</li>
 <li><b>Microphone:</b> Used only when you choose to record voice input. Recordings are not used for any other purpose.</li>
 <li><b>Notifications, alarms and boot event:</b> Used to deliver your reminders on time.</li>
 <li><b>Biometrics:</b> Used only to unlock the app locally. Biometric data never leaves your device and is not accessible to us.</li>
@@ -16,7 +16,7 @@
 <h2>How we use data</h2>
 <p>Data is used solely to provide the app's features: sign-in, saving, syncing, backing up and reminding. We do not sell your data, share it with advertisers, or use it for advertising.</p>
 <h2>Sharing</h2>
-<p>Data is processed by Google services (Firebase, Google Drive) acting as service providers. We do not share it with any other third party, except where required by law.</p>
+<p>Data is processed by Google services (Firebase Authentication, Google Drive) acting as service providers. We do not share it with any other third party, except where required by law.</p>
 <h2>Google API Services</h2>
 <p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 <h2>Retention and deletion</h2>
@@ -36,7 +36,7 @@
 <h2>البيانات التي نصل إليها</h2>
 <ul>
 <li><b>معلومات الحساب:</b> عند تسجيل الدخول بجوجل نستلم اسمك وبريدك الإلكتروني ومعرّف حسابك، ونستخدمها فقط للمصادقة ومزامنة ملاحظاتك.</li>
-<li><b>ملاحظاتك:</b> تُحفظ على جهازك، وعند تفعيل المزامنة تُحفظ في Firebase (المصادقة وCloud Firestore) مرتبطة بحسابك.</li>
+<li><b>ملاحظاتك:</b> تُحفظ على جهازك، وعند تفعيل النسخ الاحتياطي تُحفظ نسخة في مجلد بيانات التطبيق داخل Google Drive الخاص بك.</li>
 <li><b>Google Drive (مجلد بيانات التطبيق):</b> عند استخدام النسخ الاحتياطي يطلب التطبيق صلاحية <code>drive.appdata</code>، وهي تتيح الوصول إلى مجلد التطبيق المخفي فقط، وليس إلى باقي ملفاتك.</li>
 <li><b>الميكروفون:</b> يُستخدم فقط عند اختيارك التسجيل الصوتي، ولا يُستخدم لأي غرض آخر.</li>
 <li><b>الإشعارات والمنبهات وبدء التشغيل:</b> لإظهار تذكيراتك في وقتها.</li>
@@ -45,7 +45,7 @@
 <h2>كيف نستخدم البيانات</h2>
 <p>نستخدمها فقط لتشغيل ميزات التطبيق: تسجيل الدخول، الحفظ، المزامنة، النسخ الاحتياطي والتذكير. لا نبيع بياناتك ولا نشاركها مع المعلنين ولا نستخدمها للإعلانات.</p>
 <h2>المشاركة</h2>
-<p>تُعالَج البيانات عبر خدمات جوجل (Firebase وGoogle Drive) كمزوّدي خدمة. لا نشاركها مع أي طرف ثالث آخر إلا إذا فرض القانون ذلك.</p>
+<p>تُعالَج البيانات عبر خدمات جوجل (Firebase Authentication وGoogle Drive) كمزوّدي خدمة. لا نشاركها مع أي طرف ثالث آخر إلا إذا فرض القانون ذلك.</p>
 <h2>خدمات Google API</h2>
 <p>يلتزم استخدام التطبيق للمعلومات المستلمة من واجهات جوجل ونقلها بـ<a href="https://developers.google.com/terms/api-services-user-data-policy">سياسة بيانات المستخدم لخدمات Google API</a> بما فيها متطلبات الاستخدام المحدود.</p>
 <h2>الاحتفاظ والحذف</h2>
